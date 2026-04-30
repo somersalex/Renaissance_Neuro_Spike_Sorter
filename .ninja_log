@@ -1,0 +1,17 @@
+# ninja log v6
+6	803	7992214954675461	Renaissance-Neuro_autogen/timestamp	c4e70ee03e530107
+6	803	7992214954675461	Renaissance-Neuro_autogen/mocs_compilation.cpp	c4e70ee03e530107
+6	803	7992214954675461	C:/Users/sweet/Documents/QT/Renaissance-Neuro/build/Desktop_Qt_6_8_1_MinGW_64_bit-Release/Renaissance-Neuro_autogen/timestamp	c4e70ee03e530107
+6	803	7992214954675461	C:/Users/sweet/Documents/QT/Renaissance-Neuro/build/Desktop_Qt_6_8_1_MinGW_64_bit-Release/Renaissance-Neuro_autogen/mocs_compilation.cpp	c4e70ee03e530107
+808	853	7992214955707048	qrc_resources.cpp	e5f57fba883805e5
+808	853	7992214955707048	C:/Users/sweet/Documents/QT/Renaissance-Neuro/build/Desktop_Qt_6_8_1_MinGW_64_bit-Release/qrc_resources.cpp	e5f57fba883805e5
+874	1101	7992214955962248	CMakeFiles/Renaissance-Neuro.dir/resources.rc.obj	7c257e0ec0a7d21d
+968	1952	7992214956899049	CMakeFiles/Renaissance-Neuro.dir/gmm.cpp.obj	5bacf01863248051
+863	3098	7992214955847110	CMakeFiles/Renaissance-Neuro.dir/clickwidget.cpp.obj	cfcbb9549568e4bc
+858	3190	7992214955797075	CMakeFiles/Renaissance-Neuro.dir/main.cpp.obj	f8a7ab0906dacaef
+871	3486	7992214955932242	CMakeFiles/Renaissance-Neuro.dir/wavewidget.cpp.obj	f9799b2a9b6c828f
+854	3655	7992214955767074	CMakeFiles/Renaissance-Neuro.dir/Renaissance-Neuro_autogen/mocs_compilation.cpp.obj	dbb79a981171fd6
+860	7211	7992214955827084	CMakeFiles/Renaissance-Neuro.dir/mainwindow.cpp.obj	2aeff83d6e9498e4
+865	8073	7992214955872205	CMakeFiles/Renaissance-Neuro.dir/cunit.cpp.obj	9ce9d7397e1f441e
+868	12058	7992214955902256	CMakeFiles/Renaissance-Neuro.dir/cneurons.cpp.obj	be728d1e3ce0baec
+12058	96403	7992215067806883	Renaissance-Neuro.exe	844434a19f67d071
